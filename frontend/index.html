@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TrustLens | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+  <div class="auth-container">
+    <div class="card">
+      <h2>Login to TrustLens</h2>
+
+      <input type="email" id="email" placeholder="Email">
+      <input type="password" id="password" placeholder="Password">
+
+      <button onclick="loginUser()">Login</button>
+
+      <p id="error"></p>
+
+      <p class="link">
+        New user?
+        <a href="signup.html">Create account</a>
+      </p>
+    </div>
+  </div>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="auth.js"></script>
+</body>
+
+</html>

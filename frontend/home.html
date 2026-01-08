@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TrustLens | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-page">
+
+<header class="top-header">
+  <div class="nav-content">
+    <h1 class="brand-title">TrustLens</h1>
+    <button id="logoutBtn" onclick="logoutUser()">Logout</button>
+  </div>
+</header>
+
+<main class="dashboard-content">
+  <div class="main-card">
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active" onclick="selectTextTab()">Text / Messages</button>
+      <button class="tab" onclick="selectFileTab('image/*')">Images</button>
+      <button class="tab" onclick="selectFileTab('video/*')">Videos</button>
+      <button class="tab" onclick="selectFileTab('audio/*')">Calls / Audio</button>
+    </div>
+
+    <!-- Input -->
+    <h3 id="sectionTitle">Analyze Text Message</h3>
+
+    <textarea id="textInput" placeholder="Paste text, message, or link..."></textarea>
+    <input type="file" id="fileInput" style="display:none;" />
+
+    <button class="analyze-btn" onclick="analyzeContent()">Analyze Trust</button>
+
+    <!-- Result -->
+    <div class="result-section">
+      <h3>Analysis Result</h3>
+      <p><strong>Risk Level:</strong> <span id="riskLevel">—</span></p>
+      <p id="explanation">Explanation will appear here.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  Built using Google Gemini & Firebase
+</footer>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="auth.js"></script>
+<script type="module" src="dashboard.js"></script>
+
+</body>
+</html>
